@@ -4,36 +4,41 @@ Welcome to the laravel-one wiki!
 
 ### User Signup
 
-Method: POST
+POST METHOD URL
 ```
 http://dev.thestackerapp.com/api/signup
 ```
-Body:
-```
-username
-password
-email
+
+POST Body
+```javascript
+{
+    username: "new_user_name",
+    password: "OneCapitalAtLeast8WithNumber",
+    email: "some@gmail.com"
+}
 ```
 
 ### user Confirm Signup
-Method: POST
+POST METHOD URL
 ```
 http://dev.thestackerapp.com/api/confirm-signup
 ```
-POST Body
-```
-username
-code
+POST BODY
+```javascript
+{
+    username: "someusername",
+    code: "122311"
+}
 ```
 
-### Autenticate
-This is equivalent of sign in and will return a json
-Method: POST
+### Authenticate
+
+POST METHOD URL
 ```
 http://dev.thestackerapp.com/api/authenticate
 ```
 POST BODY
-```json
+```javascript
 {
     username: "",
     password: ""
