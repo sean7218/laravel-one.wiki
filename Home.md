@@ -3,7 +3,7 @@
 
 # **STACKER REST API**
 ## Table of Contents
-1. [User Management]()
+1. [User Management](#)
     - [Signup](#user-signup)
     - [Confirm Signup](#)
     - [Resend Confirmation](#)
@@ -11,11 +11,18 @@
     - [get User Claims](#)
     - [Forget Password](#)
     - [Reset Password](#)
-2. [Stack database store procedures]()
+2. [Stack Database Store Procedures](#)
     - [Create Stack](#)
     - [Read Stack](#)
     - [Update Stack](#)
     - [Delete Stack](#)
+3. [Docker Image](#)
+    - [Bitnami Base Image](#)
+    - [Docker-Compose File](#)
+4. [AWS RDS Database](#)
+    - [Connect to RDS](#)
+ 
+***
 
 ### User Signup
 
@@ -27,8 +34,8 @@ http://dev.thestackerapp.com/api/signup
 POST Body
 ```javascript
 {
-    username: "new_user_name",
-    password: "OneCapitalAtLeast8WithNumber",
+    username: "unique_username",
+    password: "123435",
     email: "some@gmail.com"
 }
 ```
