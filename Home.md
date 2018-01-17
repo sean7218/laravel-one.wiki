@@ -1,6 +1,21 @@
-Welcome to the laravel-one wiki!
+<img src="https://cdn-images-1.medium.com/max/1201/1*OGCE-B4onkKZyAzf1Ge0Ew.png" width="1000">
 
-## REST API
+
+# **STACKER REST API**
+## Table of Contents
+1. User Management
+    - [Signup](/user-signup)
+    - Confirm Signup
+    - Resend Confirmation Code
+    - Authenticate
+    - get User Claims
+    - Forget Password
+    - Reset Password
+2. Stack database store procedures
+    - Create Stack
+    - Read Stack
+    - Update Stack
+    - Delete Stack
 
 ### User Signup
 
