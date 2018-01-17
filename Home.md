@@ -3,19 +3,19 @@
 
 # **STACKER REST API**
 ## Table of Contents
-1. User Management
-    - [Signup](/user-signup)
-    - Confirm Signup
-    - Resend Confirmation Code
-    - Authenticate
-    - get User Claims
-    - Forget Password
-    - Reset Password
-2. Stack database store procedures
-    - Create Stack
-    - Read Stack
-    - Update Stack
-    - Delete Stack
+1. [User Management]()
+    - [Signup](#user-signup)
+    - [Confirm Signup](#)
+    - [Resend Confirmation](#)
+    - [Authenticate](#)
+    - [get User Claims](#)
+    - [Forget Password](#)
+    - [Reset Password](#)
+2. [Stack database store procedures]()
+    - [Create Stack](#)
+    - [Read Stack](#)
+    - [Update Stack](#)
+    - [Delete Stack](#)
 
 ### User Signup
 
