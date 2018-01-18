@@ -67,3 +67,12 @@ POST BODY
 }
 ```
 
+### Get User Role
+<p> You can assign roles to user and do service call with access control based on the claims.
+Form example, if you want to restrict User-A uploading picture but allow User-B uploading picture,
+you can check the role of the user, and make corresponding actions.
+</p>
+<h4></h4>
+```
+http://dev.thestackerapp.com/api/getUserRole
+```
