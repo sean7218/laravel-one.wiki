@@ -97,6 +97,7 @@ id
 
 ----------------------------------------------
 ### stackerapp-updateStack
+- Method: Post
 ```
 http://dev.thestackerapp.com/api/updateStack
 
