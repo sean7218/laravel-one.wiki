@@ -76,3 +76,23 @@ you can check the role of the user, and make corresponding actions.
 ```
 http://dev.thestackerapp.com/api/getUserRole
 ```
+
+### stackerapp-createStack
+```
+http://dev.thestackerapp.com/api/createStack
+
+name
+owner
+goal
+balance
+```
+---
+### stackerapp-deleteStack
+```
+http://dev.thestackerapp.com/api/deleteStack
+
+username
+id
+```
+
+
