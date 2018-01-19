@@ -95,4 +95,33 @@ username
 id
 ```
 
+----------------------------------------------
+### stackerapp-updateStack
+```
+http://dev.thestackerapp.com/api/updateStack
 
+
+id
+name
+```
+
+----------------------------------------------
+### stackerapp-getStackById
+```
+http://dev.thestackerapp.com/api/getStackById/{id}
+
+```
+
+----------------------------------------------
+### stackerapp-getStackByUser
+```
+http://dev.thestackerapp.com/api/getStackByUser/{owner}
+
+```
+
+----------------------------------------------
+### stackerapp-getStackByName
+```
+http://dev.thestackerapp.com/api/getStackByName/{owner}/{name}
+
+```
